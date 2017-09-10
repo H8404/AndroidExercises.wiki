@@ -14,4 +14,8 @@ Welcome to the AndroidExercises wiki!
 * Source code folder: basicuicomponentsexercise2
 * [Screenshots](basicUi2)
 
+## Launch a map exercise
+* Source code folder: launchmapexercise
+* [Screenshots](map)
+
 
