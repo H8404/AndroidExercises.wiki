@@ -1,0 +1,2 @@
+![image](https://github.com/H8404/AndroidExercises/blob/master/screenshots/Screenshot_1506252515.png)
+![imge2](https://github.com/H8404/AndroidExercises/blob/master/screenshots/Screenshot_1506252511.png)
