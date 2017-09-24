@@ -18,4 +18,9 @@ Welcome to the AndroidExercises wiki!
 * Source code folder: [launchmapexercise](https://github.com/H8404/AndroidExercises/tree/master/launchmapexercise)
 * [Screenshots](map)
 
+# Week 38
+
+## Image view exercise
+* Source code folder: [imageviewexercise](https://github.com/H8404/AndroidExercises/tree/master/imageviewexercise)
+* [Screenshots](image)
 
